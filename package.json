@@ -1,0 +1,52 @@
+{
+  "name": "echoes-of-the-forgotten-realm",
+  "version": "1.0.0",
+  "description": "A haunted digital temple experience for Decentraland Worlds - DCL Regenesis Labs Vibe Coding Hackathon submission",
+  "author": "faithful1ofall",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/faithful1ofall/Decentra-Echo.git"
+  },
+  "keywords": [
+    "decentraland",
+    "metaverse",
+    "web3",
+    "horror",
+    "ai-generated",
+    "hackathon",
+    "dcl-worlds"
+  ],
+  "scripts": {
+    "start": "dcl start",
+    "build": "dcl build",
+    "deploy": "dcl deploy",
+    "deploy:world": "dcl deploy --target-content https://worlds-content-server.decentraland.org",
+    "watch": "dcl build --watch",
+    "ecs:install": "npm install @dcl/sdk@latest",
+    "ecs:install-next": "npm install @dcl/sdk@next",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix"
+  },
+  "dependencies": {
+    "@dcl/sdk": "^7.5.0",
+    "@dcl-sdk/utils": "^1.2.0"
+  },
+  "devDependencies": {
+    "@dcl/eslint-config": "^1.0.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "bundleDependencies": [],
+  "prettier": {
+    "semi": false,
+    "singleQuote": true,
+    "printWidth": 100,
+    "trailingComma": "none"
+  }
+}

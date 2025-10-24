@@ -1,0 +1,123 @@
+# 3D Asset Generation Prompts
+
+## For Meshy.ai / Leonardo.ai
+
+### 1. Haunted Mirror (mirror.glb)
+**Prompt:**
+"Generate a tall ornate mirror with a cracked surface, ancient stone frame covered in glowing mystical symbols, misty ethereal fog emanating from the edges, dark fantasy style, optimized low-poly for game engine, PBR textures, eerie blue-green glow"
+
+**Settings:**
+- Style: Dark Fantasy / Gothic
+- Poly Count: Low (5k-10k triangles)
+- Texture Resolution: 2048x2048
+- Format: GLB
+- Include: Normal maps, roughness, metallic
+
+---
+
+### 2. Spectral Orb (orb.glb)
+**Prompt:**
+"Create a floating crystalline orb with internal glowing energy, cracked surface with light leaking through fissures, translucent material with particle effects, ethereal blue-white light, mystical artifact style, game-ready asset"
+
+**Settings:**
+- Style: Sci-Fi / Mystical
+- Poly Count: Low (3k-5k triangles)
+- Texture Resolution: 1024x1024
+- Format: GLB
+- Include: Emissive map for glow
+
+---
+
+### 3. Ancient Altar (altar.glb)
+**Prompt:**
+"Design a weathered stone altar with ancient symbols carved into surface, moss and cracks showing age, circular platform with raised center, dark stone material, mysterious runes that glow faintly, temple architecture style"
+
+**Settings:**
+- Style: Ancient / Mystical
+- Poly Count: Medium (8k-12k triangles)
+- Texture Resolution: 2048x2048
+- Format: GLB
+- Include: Ambient occlusion, normal maps
+
+---
+
+### 4. Ghost Pillar (pillar.glb)
+**Prompt:**
+"Create a tall stone pillar with ethereal wisps of energy spiraling around it, weathered ancient stone texture, glowing veins of light running through cracks, mystical temple column, dark fantasy aesthetic"
+
+**Settings:**
+- Style: Dark Fantasy
+- Poly Count: Low (4k-6k triangles)
+- Texture Resolution: 1024x1024
+- Format: GLB
+
+---
+
+### 5. Cursed Codex (codex.glb)
+**Prompt:**
+"Generate an ancient stone tablet or book with glowing code/text inscriptions, half broken/shattered, floating fragments held together by energy, mystical programming symbols, sci-fi meets ancient aesthetic"
+
+**Settings:**
+- Style: Sci-Fi / Ancient
+- Poly Count: Low (3k-5k triangles)
+- Texture Resolution: 1024x1024
+- Format: GLB
+
+---
+
+### 6. Ethereal Torch (torch.glb)
+**Prompt:**
+"Design a wall-mounted torch with flickering ghostly flame, ornate metal holder with ancient design, flame that phases between blue and purple, mystical fire that seems alive, game-ready prop"
+
+**Settings:**
+- Style: Dark Fantasy
+- Poly Count: Very Low (2k-3k triangles)
+- Texture Resolution: 512x512
+- Format: GLB
+- Include: Animated flame texture
+
+---
+
+### 7. Ghost Shape (ghost.glb)
+**Prompt:**
+"Create a simple humanoid ghost figure, translucent flowing robes, no detailed face just ethereal glow where head should be, wispy trailing edges, floating pose, minimalist spooky design, optimized for real-time rendering"
+
+**Settings:**
+- Style: Minimalist / Ethereal
+- Poly Count: Very Low (2k-4k triangles)
+- Texture Resolution: 1024x1024
+- Format: GLB
+- Include: Opacity/transparency maps
+
+---
+
+## Alternative Tools
+
+### Blender (Manual Creation)
+If AI generation doesn't work, use Blender with these specifications:
+- Keep poly counts low (under 10k per asset)
+- Use PBR materials
+- Export as GLB with embedded textures
+- Test in Decentraland preview before deployment
+
+### Sketchfab (Free Assets)
+Search terms:
+- "haunted mirror low poly"
+- "mystical orb game asset"
+- "ancient altar fantasy"
+- Filter: Downloadable, GLB/GLTF format, CC license
+
+---
+
+## Texture Generation (Leonardo.ai)
+
+### Wall Murals / Environmental Textures
+
+**Prompt 1: Temple Wall**
+"Ancient stone temple wall texture, mystical glowing symbols, weathered surface with moss, dark fantasy style, seamless tileable texture, 2048x2048"
+
+**Prompt 2: Floor Pattern**
+"Cracked stone floor with glowing veins of energy, ancient temple flooring, dark mystical atmosphere, seamless texture, worn and aged"
+
+**Prompt 3: Skybox**
+"Ethereal void skybox, swirling mist and darkness, distant ghostly lights, liminal space atmosphere, 360 degree panorama"

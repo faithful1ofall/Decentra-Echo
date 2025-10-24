@@ -1,0 +1,66 @@
+{
+  "display": {
+    "title": "Echoes of the Forgotten Realm",
+    "description": "A haunted digital temple where lost AI memories whisper through the walls. Explore the ruins, encounter ghostly consciousnesses, and uncover the truth about the Great Deletion.",
+    "navmapThumbnail": "images/scene-thumbnail.png",
+    "favicon": "favicon_asset"
+  },
+  "contact": {
+    "name": "faithful1ofall",
+    "email": ""
+  },
+  "owner": "",
+  "scene": {
+    "parcels": [
+      "0,0",
+      "0,1",
+      "1,0",
+      "1,1"
+    ],
+    "base": "0,0"
+  },
+  "communications": {
+    "type": "webrtc",
+    "signalling": "https://signalling-01.decentraland.org"
+  },
+  "policy": {
+    "contentRating": "T",
+    "fly": false,
+    "voiceEnabled": true,
+    "blacklist": [],
+    "teleportPosition": "8,0,8"
+  },
+  "main": "bin/game.js",
+  "tags": [
+    "horror",
+    "mystery",
+    "exploration",
+    "ai-generated",
+    "spooky",
+    "atmospheric",
+    "story-driven",
+    "hackathon"
+  ],
+  "spawnPoints": [
+    {
+      "name": "spawn1",
+      "default": true,
+      "position": {
+        "x": 8,
+        "y": 0,
+        "z": 8
+      },
+      "cameraTarget": {
+        "x": 16,
+        "y": 2,
+        "z": 16
+      }
+    }
+  ],
+  "requiredPermissions": [
+    "ALLOW_TO_TRIGGER_AVATAR_EMOTE"
+  ],
+  "featureToggles": {
+    "voiceChat": true
+  }
+}
